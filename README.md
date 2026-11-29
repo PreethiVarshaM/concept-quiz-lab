@@ -19,4 +19,4 @@ The quiz pages are intentionally plain HTML, CSS, and JavaScript, so they can be
 
 - **Java Multithreading & Concurrency** — 8 chapters and 32 questions. The separate [Thread Pool Visualizer & Interview Lab](quizzes/java-concurrency-interview-lab.html) contains the interactive diagram, staged optimization workshop, and links to eight LeetCode concurrency problems.
 - **Angular Caching** — 4 chapters, 16 starter questions covering general caching concepts.
-- **Operating Systems** — Process Management is the first topic, with diagrams, a five-question quiz, written prompts, and a Medium article outline. Concurrency is marked complete in the roadmap.
+- **Operating Systems** — Process Management is the first post-reading practice topic, with visual recaps, three short-answer prompts, and a five-question quiz. Concurrency is marked complete in the roadmap.
